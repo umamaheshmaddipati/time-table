@@ -1,0 +1,74 @@
+table{
+    text-align: center;
+}
+th{
+    background-color: aqua;
+}
+.lunch{
+    color: green;
+    background-color: yellow;
+}
+.timetable{
+    color: azure;
+    background-color: black;
+}
+.day{
+    background-color: brown;
+    color: pink;
+}
+.LAB{
+    background-color: blueviolet;
+    color: green;
+}
+.sem{
+    background-color: chocolate;
+    color: aquamarine;
+}
+.Eng{
+    background-color:darksalmon ;
+    color: crimson;
+}
+.Tel{
+    background-color:hotpink;
+    color: gold;
+}
+.maths{
+    color: blue;
+    background-color:darkorange;
+}
+.Hin{
+    color: darkcyan;
+    background-color: azure;
+}
+.Phy{
+    color: violet;
+    background-color: yellowgreen;
+}
+.Sci{
+    background-color: tomato;
+    color: aqua;
+}
+.Soc{
+    background-color: teal;
+    color: brown;
+}
+.Hin{
+    color: chartreuse;
+    background-color: tan;
+}
+.Chem{
+    background-color: slategray;
+    color: darkred;
+}
+.Lib{
+    color: darkgreen;
+    background-color:violet;
+}
+.Spo{
+    color: dodgerblue;
+    background-color: dimgray;
+}
+.Pd{
+    color: gold;
+    background-color: cadetblue;
+}
